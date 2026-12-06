@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Uploaded temporary files / local data
+data/uploads/
+data/chroma/
+data/study_notes.db
+data/study_notes.db-shm
+data/study_notes.db-wal
+*.log
+.DS_Store
+Thumbs.db
